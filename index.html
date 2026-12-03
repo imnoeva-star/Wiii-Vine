@@ -7,6 +7,10 @@
   <meta name="description" content="Découvrez Elixir Tropical, un vin rouge artisanal produit en RDC à base de maïs et de raisins. Une création congolaise qui valorise les produits agricoles locaux.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://elixir-tropical.onrender.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <title>Elixir Tropical | Vin artisanal congolais à base de maïs et raisins</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Elixir Tropical">
@@ -14,7 +18,7 @@
   <meta property="og:title" content="Elixir Tropical | Vin artisanal congolais">
   <meta property="og:description" content="Découvrez notre vin rouge artisanal produit en RDC à base de maïs et de raisins.">
   <meta property="og:url" content="https://elixir-tropical.onrender.com/">
-  <meta property="og:image" content="https://elixir-tropical.onrender.com/assets/images/nouvelle%20bouteille.jpeg">
+  <meta property="og:image" content="https://elixir-tropical.onrender.com/assets/images/nouvelle-bouteille.jpeg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="960">
   <meta property="og:image:height" content="1280">
@@ -22,12 +26,21 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Elixir Tropical | Vin artisanal congolais">
   <meta name="twitter:description" content="Un vin rouge artisanal produit en RDC à base de maïs et de raisins.">
-  <meta name="twitter:image" content="https://elixir-tropical.onrender.com/assets/images/nouvelle%20bouteille.jpeg">
+  <meta name="twitter:image" content="https://elixir-tropical.onrender.com/assets/images/nouvelle-bouteille.jpeg">
   <meta name="twitter:image:alt" content="Bouteille de vin artisanal Elixir Tropical">
+  <!-- Mettre à jour le domaine des URL canoniques et des données structurées lors de la connexion du domaine personnalisé. -->
+  <!-- Garder Product.offers aligné sur le prix affiché ; mettre à jour price et priceCurrency ensemble, ou retirer offers si le prix n’est plus public. Ne renseigner availability qu’après confirmation du stock. -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://elixir-tropical.onrender.com/#website",
+          "name": "Elixir Tropical",
+          "alternateName": "Elixir Tropical RDC",
+          "url": "https://elixir-tropical.onrender.com/"
+        },
         {
           "@type": "Organization",
           "@id": "https://elixir-tropical.onrender.com/#organization",
@@ -43,10 +56,16 @@
           "@id": "https://elixir-tropical.onrender.com/#produit",
           "name": "Vin rouge artisanal Elixir Tropical",
           "description": "Vin artisanal produit en République démocratique du Congo à base de maïs et de raisins. Bouteille de 750 ml.",
-          "image": "https://elixir-tropical.onrender.com/assets/images/nouvelle%20bouteille.jpeg",
+          "image": "https://elixir-tropical.onrender.com/assets/images/nouvelle-bouteille.jpeg",
           "category": "Vin rouge artisanal",
           "brand": {
             "@id": "https://elixir-tropical.onrender.com/#organization"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://elixir-tropical.onrender.com/#produit",
+            "priceCurrency": "USD",
+            "price": "10.00"
           }
         }
       ]
@@ -115,7 +134,7 @@
     <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 lg:px-8" aria-label="Navigation principale">
       <a href="#accueil" class="flex shrink-0 items-center gap-3" aria-label="Elixir Tropical, accueil">
         <span class="media-frame grid h-11 w-11 shrink-0 place-items-center rounded-full border border-gold/40 bg-white/70 p-1">
-          <img class="brand-logo-image" src="./assets/images/logo%20avant.jpeg" alt="Logo Elixir Tropical" data-fallback="Logo Elixir Tropical">
+          <img class="brand-logo-image" src="./assets/images/logo-elixir-tropical.jpeg" alt="Elixir Tropical : logo officiel représentant le maïs et les raisins" data-fallback="Logo Elixir Tropical">
           <span class="media-fallback" aria-hidden="true"><span><i data-lucide="grape"></i>ET</span></span>
         </span>
         <span class="font-display text-lg font-bold leading-tight text-wine sm:text-xl">Elixir Tropical</span>
@@ -165,7 +184,7 @@
         </div>
         <div class="relative mx-auto w-full max-w-[34rem] reveal">
           <div class="media-frame aspect-[4/5] rounded-t-[48%] rounded-b-[2rem] shadow-soft">
-            <img class="hero-image" src="./assets/images/nouvelle%20bouteille.jpeg" alt="Bouteille de vin artisanal Elixir Tropical" data-fallback="Bouteille Elixir Tropical">
+            <img class="hero-image" src="./assets/images/nouvelle-bouteille.jpeg" alt="Elixir Tropical : bouteille de vin rouge artisanal à base de maïs et de raisins" data-fallback="Bouteille Elixir Tropical">
             <span class="media-fallback" aria-hidden="true"><span><i data-lucide="wine"></i>Bouteille de vin artisanal</span></span>
           </div>
           <span class="absolute right-3 top-5 rounded-full border border-gold/40 bg-cream/95 px-4 py-2 text-[10px] font-extrabold uppercase tracking-[.14em] text-wine shadow-sm">100% artisanal</span>
@@ -190,7 +209,7 @@
         <div class="grid items-center gap-14 lg:grid-cols-[.8fr_1.2fr]">
           <div class="relative mx-auto w-full max-w-md reveal">
             <div class="media-frame aspect-[4/5] rounded-2xl">
-              <img src="./assets/images/fondatrice-bouteilles.jpeg.jpeg" alt="La promotrice d'Elixir Tropical avec ses bouteilles" data-fallback="La promotrice avec ses bouteilles">
+              <img src="./assets/images/fondatrice-bouteilles.jpeg" alt="Elixir Tropical : la fondatrice avec ses bouteilles de vin artisanal" data-fallback="La promotrice avec ses bouteilles">
               <span class="media-fallback" aria-hidden="true"><span><i data-lucide="user-round"></i>La promotrice avec ses bouteilles</span></span>
             </div>
             <div class="absolute -bottom-5 -right-3 rounded-2xl bg-wine px-5 py-4 text-white shadow-soft sm:-right-7">
@@ -230,8 +249,9 @@
                 <p>Notre particularité est de proposer un vin issu d’une matière première peu conventionnelle dans ce secteur, tout en mettant en valeur le savoir-faire artisanal et les ressources agricoles de la RDC.</p>
               </div>
             </div>
-            <div class="mt-8 flex items-center gap-3 border-t border-ink/10 pt-5">
-              <span class="font-display text-3xl text-gold">750</span><span class="text-xs font-bold uppercase tracking-[.16em] text-muted">ml · bouteille</span>
+            <div class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-ink/10 pt-5">
+              <span class="inline-flex items-center gap-3"><span class="font-display text-3xl text-gold">750</span><span class="text-xs font-bold uppercase tracking-[.16em] text-muted">ml · bouteille</span></span>
+              <span class="inline-flex items-center gap-3" aria-label="Prix public : 10 dollars américains"><span class="font-display text-3xl text-gold">10</span><span class="text-xs font-bold uppercase tracking-[.16em] text-muted">USD · prix public</span></span>
             </div>
           </div>
           <div class="media-frame group min-h-[18rem] rounded-3xl shadow-soft sm:min-h-[25rem]">
@@ -248,8 +268,8 @@
             <h3 class="mt-2 font-display text-2xl text-wine sm:text-3xl">Des bouteilles et des clients satisfaits.</h3>
           </div>
           <div class="media-frame aspect-[4/3] rounded-3xl shadow-soft">
-            <button id="brand-carousel-image-button" type="button" class="absolute inset-0 h-full w-full text-left" data-lightbox data-src="./assets/images/Client%20satisfait%201.jpeg" data-alt="Client satisfait 1 avec Elixir Tropical" aria-label="Agrandir la photo du client satisfait">
-              <img id="brand-carousel-image" class="absolute inset-0" src="./assets/images/Client%20satisfait%201.jpeg" alt="Client satisfait 1 avec Elixir Tropical">
+            <button id="brand-carousel-image-button" type="button" class="absolute inset-0 h-full w-full text-left" data-lightbox data-src="./assets/images/client-satisfait-1.jpeg" data-alt="Elixir Tropical : client avec une bouteille de vin artisanal" aria-label="Agrandir la photo du client satisfait">
+              <img id="brand-carousel-image" class="absolute inset-0" src="./assets/images/client-satisfait-1.jpeg" alt="Elixir Tropical : client avec une bouteille de vin artisanal">
               <span id="brand-carousel-fallback" class="media-fallback" aria-hidden="true"><span><i data-lucide="image"></i>Photo momentanément indisponible</span></span>
               <span class="absolute inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-black/70 to-transparent p-5 pt-14 text-white"><span id="brand-carousel-caption" class="font-display text-xl">Client satisfait</span><i data-lucide="expand" class="h-5 w-5"></i></span>
             </button>
@@ -283,7 +303,7 @@
     <div class="mx-auto flex max-w-7xl flex-col justify-between gap-6 sm:flex-row sm:items-center">
       <a href="#accueil" class="flex items-center gap-3" aria-label="Elixir Tropical, retour à l’accueil">
         <span class="media-frame grid h-11 w-11 shrink-0 place-items-center rounded-full border border-gold/40 bg-white p-1">
-          <img class="brand-logo-image" src="./assets/images/logo%20avant.jpeg" alt="">
+          <img class="brand-logo-image" src="./assets/images/logo-elixir-tropical.jpeg" alt="Elixir Tropical : logo officiel">
           <span class="media-fallback" aria-hidden="true"><span><i data-lucide="grape"></i>ET</span></span>
         </span>
         <span><span class="block font-display text-xl">Elixir Tropical</span><span class="mt-1 block text-[10px] uppercase tracking-[.15em] text-white/55">L'authenticité du terroir congolais</span></span>
@@ -296,7 +316,7 @@
   <div id="lightbox" class="fixed inset-0 z-50 grid place-items-center bg-ink/90 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Aperçu de l’image" hidden>
     <button id="lightbox-close" class="absolute right-4 top-4 grid h-12 w-12 place-items-center rounded-full bg-white/10 text-white transition hover:bg-white/20" aria-label="Fermer l’aperçu"><i data-lucide="x" class="h-6 w-6"></i></button>
     <figure class="max-h-[90vh] max-w-6xl">
-      <img id="lightbox-image" class="mx-auto max-h-[82vh] max-w-full rounded-xl object-contain" alt="">
+      <img id="lightbox-image" class="mx-auto max-h-[82vh] max-w-full rounded-xl object-contain" alt="Elixir Tropical : aperçu d’une photo">
       <figcaption id="lightbox-caption" class="mt-4 text-center text-sm text-white/80"></figcaption>
       <p id="lightbox-fallback" class="hidden rounded-xl border border-white/20 bg-white/10 p-10 text-center text-white">Cette image n’est pas encore disponible. Déposez le fichier indiqué dans <code class="text-gold">/assets/images/</code>.</p>
     </figure>
@@ -339,10 +359,10 @@
     document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
     const brandSlides = [
-      { src: "./assets/images/Client%20satisfait%201.jpeg", alt: "Client satisfait 1 avec Elixir Tropical", caption: "Un client satisfait" },
-      { src: "./assets/images/Bouteille%20de%20face.jpeg", alt: "Face avant de la bouteille Elixir Tropical", caption: "La bouteille Elixir Tropical" },
-      { src: "./assets/images/Client%20satisfait%202.jpeg", alt: "Client satisfait 2 avec Elixir Tropical", caption: "Un autre client satisfait" },
-      { src: "./assets/images/Client%20satsifait%203.jpeg", alt: "Client satisfait 3 avec Elixir Tropical", caption: "La satisfaction de nos clients" }
+      { src: "./assets/images/client-satisfait-1.jpeg", alt: "Elixir Tropical : client avec une bouteille de vin artisanal", caption: "Un client satisfait" },
+      { src: "./assets/images/bouteille-de-face.jpeg", alt: "Elixir Tropical : vue de face de la bouteille de vin artisanal", caption: "La bouteille Elixir Tropical" },
+      { src: "./assets/images/client-satisfait-2.jpeg", alt: "Elixir Tropical : client découvrant le vin artisanal", caption: "Un autre client satisfait" },
+      { src: "./assets/images/client-satisfait-3.jpeg", alt: "Elixir Tropical : client avec une bouteille de vin artisanal", caption: "La satisfaction de nos clients" }
     ];
     const brandCarouselImage = document.getElementById("brand-carousel-image");
     const brandCarouselImageButton = document.getElementById("brand-carousel-image-button");
